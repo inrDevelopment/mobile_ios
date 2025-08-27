@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Leitor INR",
+    "slug": "leitor-inr",
+    "version": "1.2.0",
+    "orientation": "portrait",
+    "icon": "./assets/store_icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splashscreen_logo.png",
+      "backgroundColor": "#ffffff",
+      "resizeMode": "cover"
+    },
+    "android": {
+      "package": "com.inrdev.leitorinr",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": ["NOTIFICATIONS"],
+      "googleServicesFile": "./google-services.json"
+    },
+    "ios": {
+      "bundleIdentifier": "com.inrdev.leitorinr",
+      "buildNumber": "5",
+      "supportsTablet": true,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "UIBackgroundModes": ["remote-notification"]
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "70fe34f9-0ea5-4aae-9c0f-f5857e2683d5"
+      }
+    },
+    "plugins": ["expo-notifications"]
+  }
+}

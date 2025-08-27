@@ -1,3 +1,0 @@
-const Atestepp = () => {
-  return;
-};

@@ -3,8 +3,8 @@ import { Bulletin } from "../../interfaces";
 export type RootListType = {
   Home: undefined;
   Classificators: { classificator: Bulletin };
-  Bulletins: { boletim: Bulletin };
-  BulletinItem: { boletimId: number };
+  Boletins: { boletim: Bulletin };
+  BulletimItem: { boletimId: number };
   ClassificatorItem: { classificadorId: number };
   LogIn: undefined;
   RetrievePassword: undefined;
